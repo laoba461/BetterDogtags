@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "weightReductionKg": 10.0,
+  "applyToBear": true,
+  "applyToUsec": true,
+  "applyToSpecialVariants": true
+}

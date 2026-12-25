@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+dist/
+artifacts/
+
+# Test output and transient test folders
+tests/**/bin/
+tests/**/obj/
+.betterdogtags-tests-*/
+
+# IDE / local files
+.vs/
+.idea/
+*.user
+*.suo
